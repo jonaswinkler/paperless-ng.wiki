@@ -111,7 +111,7 @@ To generate, click on the SSH key and select `Generate New Key`. I used `RSA` wi
 When you are done, click `Share Public Key` and add it to your Paperless user. See: [linuxhandbook.com](https://linuxhandbook.com/add-ssh-public-key-to-server/)
 
 ```bash
-$ mkdir -p ~/.ssh && echo "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCSx5mBYPqSe0zy6YAs94Wxapj1o9nxaVBxjnYxPWo8HXe8HRg [...] Shortcuts on Daniel’s iPhone" >> ~/.ssh/authorized_hosts
+$ mkdir -p ~/.ssh && echo "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCSx5mBYPqSe0zy6YAs94Wxapj1o9nxaVBxjnYxPWo8HXe8HRg [...] Shortcuts on Daniel’s iPhone" >> ~/.ssh/authorized_keys
 ```
 
 ### Step 5: Test it
